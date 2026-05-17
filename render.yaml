@@ -1,0 +1,6 @@
+services:
+  - type: worker
+    name: curve-bot
+    runtime: python
+    buildCommand: "pip install -r requirements.txt"
+    startCommand: "python CvxCRV.py"
